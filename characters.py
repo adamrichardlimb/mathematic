@@ -1,6 +1,5 @@
 from glyph_system import Direction, Position, Ligature, CollisionPoint, Glyph
 
-# Your definition of 'A'
 a_col1_lig1 = Ligature(Direction.SOUTH, 1)
 a_col1_lig2 = Ligature(Direction.NORTH, 1)
 a_col1_lig3 = Ligature(Direction.EAST, 2)

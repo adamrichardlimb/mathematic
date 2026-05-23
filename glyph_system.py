@@ -40,9 +40,7 @@ class CollisionPoint:
 class Glyph:
     collisions: List[CollisionPoint] = field(default_factory=list)
 
-# New code to calculate midpoints and render
 
-# New code to calculate midpoints and render
 def get_ligature_midpoint(collision_point: CollisionPoint, ligature: Ligature):
     """Calculate the midpoint of a ligature from its collision point."""
     start_x, start_y = collision_point.position.value
